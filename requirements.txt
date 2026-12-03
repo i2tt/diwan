@@ -1,0 +1,5 @@
+python-pptx
+Pillow
+lxml
+requests
+mcp>=2
