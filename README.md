@@ -28,7 +28,33 @@ The title and the numbers come from your material. The skill does not invent the
 - Arabic: right to left layout, mirrored positions and Arabic fonts
 - Checks: renders every slide and tests words, font size, bounds, overlap, whitespace and Morph pairing
 
-## Installation
+## Install with a prompt
+
+Copy one of these and send it to your AI agent. The agent needs to be able to run commands on your computer.
+
+English
+
+```text
+Install the Diwan skill from https://github.com/i2tt/diwan
+1. Find your skills folder and clone the repository into a folder named diwan inside it. If that folder already exists, ask me before changing it.
+2. Install the Python packages in requirements.txt.
+3. Check for LibreOffice, Poppler, and the IBM Plex Sans Arabic and Inter fonts. Show me what is missing and ask before installing it.
+4. Build examples/showcase.json with scripts/build.py, run scripts/qa.py on the result, and look at the rendered slides.
+5. Tell me what worked, what failed, and whether I need to restart you before the skill appears.
+```
+
+العربية
+
+```text
+ثبّت مهارة Diwan من https://github.com/i2tt/diwan
+١. اعثر على مجلد المهارات عندك، واستنسخ المستودع داخله في مجلد باسم diwan. إذا كان المجلد موجوداً فاسألني قبل تغييره.
+٢. ثبّت حزم Python المذكورة في requirements.txt.
+٣. تحقق من وجود LibreOffice وPoppler وخطي IBM Plex Sans Arabic وInter. اعرض لي الناقص واسألني قبل تثبيته.
+٤. ابنِ examples/showcase.json بالسكربت scripts/build.py، وشغّل scripts/qa.py على الناتج، وراجع صور الشرائح.
+٥. أخبرني بما نجح وما فشل، وهل أحتاج إلى إعادة تشغيلك حتى تظهر المهارة.
+```
+
+## Manual installation
 
 On Windows PowerShell, from your agent's skills folder
 
